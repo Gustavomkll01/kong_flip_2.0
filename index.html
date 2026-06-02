@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kong Flip</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div id="menu">
+    <h1>KONG FLIP</h1>
+    <button id="startButton" class="button">Iniciar Jogo</button>
+    <button id="instructionsButton" class="button">Instruções</button>
+  </div>
+  <div id="instructions">
+    <h2>Instruções</h2>
+    <p>Pressione a barra de espaço para fazer o macaco pular e evitar os obstáculos. Quanto mais tempo sobreviver, maior
+      será sua pontuação!</p>
+    <button id="backToMenu" class="button">Voltar ao Menu</button>
+  </div>
+  <div id="game">
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <div id="gameOver" class="overlay">
+      <p>Sua Pontuação: <span id="scoreDisplay">0</span></p>
+      <button id="restartButton" class="button">Reiniciar</button>
+      <button id="backToMenuGameOver" class="button">Voltar ao Menu</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+
+</html>
+
+
+</html>
